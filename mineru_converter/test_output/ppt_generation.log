@@ -1,0 +1,4 @@
+2026-01-20 21:10:18.403 | INFO     | ppt_generator:generate_from_result:292 - 开始生成PPT演示文稿
+2026-01-20 21:10:18.442 | INFO     | ppt_generator:generate_from_result:316 - PPT已保存: test_output\test_presentation.pptx (共 2 张幻灯片)
+2026-01-20 21:10:18.442 | INFO     | ppt_generator:generate_summary_ppt:428 - 生成摘要版PPT
+2026-01-20 21:10:18.469 | INFO     | ppt_generator:generate_summary_ppt:461 - 摘要PPT已保存: test_output\test_summary.pptx
